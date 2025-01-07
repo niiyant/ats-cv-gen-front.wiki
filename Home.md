@@ -53,4 +53,4 @@ El backend se encargará de:
 ## Tecnologías Utilizadas
 
 *   **Frontend:** React, Next.js, Tailwind CSS.
-*   **Backend:** : Por elegir Node.js con Express o Python con Flask/FastAPI, Base de datos : Por elegir 
+*   **Backend:** : Python con FastAPI
