@@ -5,6 +5,8 @@ Este documento contiene la información de contacto de los miembros del equipo y
 ### Equipo de Liderazgo
 
 *   **UI:** [**Drak**](https://github.com/jeanroadev) ([LinkedIn](https://www.linkedin.com/in/jeanmra))
+*   **FrontEnd:** [**Victor**](https://github.com/vctorqui) ([LinkedIn](https://www.linkedin.com/in/victorqui))
+
 
 ### Equipo de Desarrollo
 
@@ -21,11 +23,13 @@ Este documento contiene la información de contacto de los miembros del equipo y
     *   [**Rome**](https://github.com/rodripavon97) ([LinkedIn](https://www.linkedin.com/in/rodrigopavongomez/)) - Kotlin, Springboot, Angular, MySQL
     *   [**Adrián**](https://github.com/AdriHervel) ([LinkedIn](https://www.linkedin.com/in/adrianhervel)) - FastAPI, Django, PostgreSQL/DynamoDB, Linux, Docker, AWS Lambda Serverless
     *   [**Luciano**](https://github.com/lucianoigit) ([LinkedIn](https://www.linkedin.com/in/luciano-iriarte-soft/)) - Python, FastAPI, MySQL/PostgreSQL, .NET Core, Docker/Nginx/Shell
+    *   [**Jean Carlos**](https://github.com/jeantapias) ([LinkedIn](https://www.linkedin.com/in/jean-tapias/)) DBA
 *   **QA Testing:**
     *   [**Julián**](https://github.com/Outeyral) ([LinkedIn](https://www.linkedin.com/in/julian-outeyral))
     *   [**Francisco**](https://github.com/franciscoluna-28) ([LinkedIn](https://www.linkedin.com/in/franciscoluna28/)) - Vitest
     *   [**Rome**](https://github.com/rodripavon97) ([LinkedIn](https://www.linkedin.com/in/rodrigopavongomez/))
     *   [**Jose**](https://github.com/JoseI11): [LinkedIn](www.linkedin.com/in/jose-imhoff)
+    
 
 ### Equipo de Diseño UX/UI
 
@@ -41,6 +45,3 @@ Este documento contiene la información de contacto de los miembros del equipo y
 *   [**Deisy**]() ([LinkedIn](https://www.linkedin.com/in/drcervantesgarces3690))
 *   **Scrum Master:** [**Leo**]() ([LinkedIn](https://www.linkedin.com/in/silvaleonardoandres))
 
-### Equipo de Base de Datos (DBA)
-
-*   [**Jean Carlos**](https://github.com/jeantapias) ([LinkedIn](https://www.linkedin.com/in/jean-tapias/))
