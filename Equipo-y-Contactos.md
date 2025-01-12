@@ -1,6 +1,6 @@
 # Equipo y Contactos
 
-Este documento contiene la información de contacto de los miembros del equipo y su asignación a los diferentes roles del proyecto. Puedes consultar el archivo de [Contactos](Contactos.md) para obtener más detalles sobre cada miembro.
+Este documento contiene la información de contacto de los miembros del equipo y su asignación a los diferentes roles del proyecto. Puedes consultar el archivo de [Contactos](Equipo-y-Contactos) para obtener más detalles sobre cada miembro.
 
 ### Equipo de Liderazgo
 
