@@ -19,6 +19,7 @@ Este documento contiene la información de contacto de los miembros del equipo y
     *   [**Gary**](https://github.com/GarWox) ([LinkedIn](https://www.linkedin.com/in/garwox/)) - Node.js, HTML, CSS, JavaScript, Vue.js
     *   [**Victor**](https://github.com/vctorqui) ([LinkedIn](https://www.linkedin.com/in/victorqui)) - React, Next.js, TypeScript & JavaScript, Astro, Tailwind CSS, Material UI (Líder del Equipo)
     *   [**Jose Luis**](https://github.com/jospaquim) ([LinkedIn](https://www.linkedin.com/in/jospaquim/)) - Angular, Bootstrap, HTML, CSS, JavaScript, TypeScript, SQL, MySQL/PostgreSQL
+    * [**Benja**](https://github.com/HeadLightsDc/) - Python, JavaScript, Docker, Django, MySQL, HTML, CSS 
 *   **Backend:**
     *   [**Julián**](https://github.com/Outeyral) ([LinkedIn](https://www.linkedin.com/in/julian-outeyral))(Líder del Equipo)
     *   [**Justin**](https://github.com/justin-A18) ([LinkedIn](https://www.linkedin.com/in/dev-justinh)) - Nest, Postgres, Mongo
@@ -26,6 +27,7 @@ Este documento contiene la información de contacto de los miembros del equipo y
     *   [**Rome**](https://github.com/rodripavon97) ([LinkedIn](https://www.linkedin.com/in/rodrigopavongomez/)) - Kotlin, Springboot, Angular, MySQL
     *   [**Adrián**](https://github.com/AdriHervel) ([LinkedIn](https://www.linkedin.com/in/adrianhervel)) - FastAPI, Django, PostgreSQL/DynamoDB, Linux, Docker, AWS Lambda Serverless
     *   [**Luciano**](https://github.com/lucianoigit) ([LinkedIn](https://www.linkedin.com/in/luciano-iriarte-soft/)) - Python, FastAPI, MySQL/PostgreSQL, .NET Core, Docker/Nginx/Shell
+    * [**Benja**](https://github.com/HeadLightsDc/) - Python, JavaScript, Docker, Django, MySQL, HTML, CSS 
     *   [**Jean Carlos**](https://github.com/jeantapias) ([LinkedIn](https://www.linkedin.com/in/jean-tapias/)) DBA
 *   **QA Testing:**
     *   [**Julián**](https://github.com/Outeyral) ([LinkedIn](https://www.linkedin.com/in/julian-outeyral))(Líder del Equipo)
